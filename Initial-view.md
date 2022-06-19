@@ -29,6 +29,37 @@ Responsibilities:
 3. get info on how many developers got negative balance today
 4. get info about the most expensive task for period (day, week, month)
 
+## Models
+### AuthToken
+* userId
+* token
+* role
+### User
+* name
+* role
+### UserRole
+* Dev/Manager
+### Task
+* name
+* desc
+* status: Open/Close
+* cost
+* assignee: userId
+### Wallet
+* userId
+* balance
+* dailyBalance
+### WalletTransaction
+* walletId
+* money
+* type: Debit/Credit
+* desc
+
+
+
+
+
+
 
 
 
