@@ -13,12 +13,23 @@ Responsibilities:
 2. create task
 3. update task
 4. re-assign all tasks
-
+5. calculate task
 
 ### Accounting Service
 Responsibilities:
 1. get wallet (daily balance) for user
 2. get wallet transactions (daily transactions)
-4. credit wallet for task completion
-5. debit wallet on task creation
+3. credit wallet for task completion
+4. debit wallet on task creation
+
+### Analytics Service
+Responsibilities:
+1. get info on how much earned by company
+2. get info on how much earned by dev user
+3. get info on how many developers got negative balance today
+4. get info about the most expensive task for period (day, week, month)
+
+
+
+
 
