@@ -58,6 +58,9 @@ Responsibilities:
 ## Services communication
 ![aTES-v0](https://user-images.githubusercontent.com/13149735/174498211-549739db-4a6e-4fc8-b221-70a17e69ec2c.png)
 
+## Open questions
+* In current solution all services should have access to users database, i need to figure out how to share users among services to be able to avoid shared db.
+
 
 
 
